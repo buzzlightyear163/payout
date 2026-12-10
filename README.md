@@ -1,7 +1,7 @@
 Kategori: Checker (verktyg för traders)
 Tagline: Does it actually pay?
 Plattform: bestäms av CA:n (slutar den på "pump" blir det pump.fun, annars Raydium LaunchLab)
-CA: (vid launch)   Domän: (ej vald)   X: (ej satt)
+CA: CdLHYSrps6BYB8enD63KUsZPsthzvw2xsMb6LG11SnuL (Raydium LaunchLab)   Domän: (ej vald)   X: https://x.com/Payoutcheckapp
 Stil: looken "Trench Wrapped" från designbiblioteket (looks/wrapped): krämvitt papper, svart text, ultramarin #2B36F0, Unbounded / Hanken Grotesk / Spline Sans Mono. Egen produkt: ett ultramarint "payout statement" i stället för story-korten.
 
 PAYOUT: klistra in en coin eller launchpad som lovar att betala holders (varje timme, var 4:e timme, varje dag) eller att fylla en reserv, plus dess fee-wallet. Sajten läser vad som faktiskt har betalats ut och gör det till ett statement som går att posta. Sajten ber ALDRIG om privat nyckel, seed phrase eller wallet-anslutning. Klistrar man in något som ser ut som en privat nyckel eller seed phrase raderas det direkt.

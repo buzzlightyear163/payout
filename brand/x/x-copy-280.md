@@ -1,7 +1,8 @@
 # PAYOUT – X-kit (konto utan Premium, max 280 tecken per inlägg)
 
 Namn: PAYOUT ($PAYOUT) – Does it actually pay?
-Handle (förslag): @payoutcheck · Domän (förslag): payoutcheck.app · Sajt nu: payout-black.vercel.app
+Handle: @Payoutcheckapp · Domän (förslag): payoutcheck.app · Sajt nu: payout-black.vercel.app
+CA: CdLHYSrps6BYB8enD63KUsZPsthzvw2xsMb6LG11SnuL (Raydium LaunchLab)
 Kärnmening: $PAYOUT checks if a coin that promises to pay holders actually does, straight from its fee wallet.
 
 ## Profil
@@ -27,7 +28,7 @@ $PAYOUT reads the fee wallet and shows hours paid vs promised, every missed hour
 Check one: [länk]
 
 ### Svar 1 – CA (70/280)
-CA: [CA]
+CA: CdLHYSrps6BYB8enD63KUsZPsthzvw2xsMb6LG11SnuL
 
 This is the only CA.
 
@@ -46,7 +47,7 @@ Hourly payouts are easy to promise and easy to check.
 
 Paste a coin and its fee wallet. PAYOUT counts every hour it paid and every hour it skipped.
 
-CA: [CA]
+CA: CdLHYSrps6BYB8enD63KUsZPsthzvw2xsMb6LG11SnuL
 [länk]
 
 ### 2. Dag 1–2 – Sent elsewhere (247/280) – bifoga skärmdump av "Payouts, itemized" från en riktig check
