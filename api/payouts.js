@@ -79,8 +79,9 @@ async function call(url, opt, ms) {
 
 module.exports = async (req, res) => {
   res.setHeader("content-type", "application/json; charset=utf-8");
-  const rpcKey = ((process.env.RPC_URL || "").match(/api-key=([A-Za-z0-9-]+)/) || [])[1];
-  const key = (process.env.HELIUS_API_KEY || rpcKey || "").trim();
+  // the Helius key, from HELIUS_API_KEY (or the variable named "payout"); a full Helius URL also works: the key is taken out of it
+  const raw = (process.env.HELIUS_API_KEY || process.env.payout || process.env.PAYOUT || process.env.RPC_URL || "").trim();
+  const key = ((raw.match(/api-key=([A-Za-z0-9-]+)/) || [])[1] || raw).trim();
   const q = req.query || {};
   if (q.ping !== undefined) {
     res.setHeader("cache-control", "no-store");
