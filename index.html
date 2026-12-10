@@ -993,7 +993,7 @@ function statement(R, tone = "blue"){
       ${R.kind === "reserve" ? cell("Taken out", rf(R.otherSol), "SOL") : cell("Holders paid", fmt(R.holders))}
       ${cell(R.W.last, lastV, lastU)}
     </div>
-    <div class="sh-foot"><span>Public Solana data</span><span>${stampDate(R.at || Date.now() / 1000)}</span></div>`;
+    <div class="sh-foot"><span>${R.demo ? "Example data · not a real check" : "Public Solana data"}</span><span>${stampDate(R.at || Date.now() / 1000)}</span></div>`;
 }
 
 let check = demoCheck();

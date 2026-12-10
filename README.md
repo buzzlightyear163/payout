@@ -35,4 +35,5 @@ Larp (märkt "Coming" på sajten): hitta fee-walleten automatiskt från bara coi
 - docs.html: docs
 - api/payouts.js: läser Helius, en sida i taget
 - api/proxy.js: hämtar prisdata när webbläsaren inte får (CORS)
-- fav.png, og.png, grafik/pfp.png
+- fav.png, og.png
+- brand/: pfp-A/B/C.png (1000×1000), banner.png (1500×500), launch.png (1600×900), x/x-copy-280.md (X-kit utan Premium)
